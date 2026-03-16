@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - 備えメモ</title>
+  <style>
+    :root {
+      --color-bg: #fafafa;
+      --color-surface: #ffffff;
+      --color-primary: #2d6a4f;
+      --color-primary-light: #e9f5ee;
+      --color-text: #1a1a1a;
+      --color-text-secondary: #555555;
+      --color-text-muted: #888888;
+      --color-border: #e0e0e0;
+      --color-accent: #40916c;
+      --max-width: 720px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+      color: #ffffff;
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+
+    header .app-icon {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    header .subtitle {
+      font-size: 0.95rem;
+      opacity: 0.85;
+      font-weight: 400;
+    }
+
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+    }
+
+    .lang-toggle {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .lang-toggle button {
+      background: var(--color-primary-light);
+      color: var(--color-primary);
+      border: 1px solid var(--color-primary);
+      padding: 0.4rem 1.2rem;
+      border-radius: 2rem;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-toggle button:hover {
+      background: var(--color-primary);
+      color: #ffffff;
+    }
+
+    section {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 12px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    section h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--color-primary);
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--color-primary-light);
+    }
+
+    section h2 .en {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--color-text-muted);
+      margin-top: 0.15rem;
+    }
+
+    section p,
+    section li {
+      font-size: 0.95rem;
+      color: var(--color-text-secondary);
+    }
+
+    section p+p {
+      margin-top: 0.75rem;
+    }
+
+    section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    section ul li {
+      position: relative;
+      padding-left: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    section ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.65rem;
+      width: 6px;
+      height: 6px;
+      background: var(--color-accent);
+      border-radius: 50%;
+    }
+
+    .highlight-box {
+      background: var(--color-primary-light);
+      border-left: 4px solid var(--color-primary);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin: 1rem 0;
+    }
+
+    .highlight-box p {
+      color: var(--color-primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .en-block {
+      display: none;
+      margin-top: 1rem;
+      padding-top: 0.75rem;
+      border-top: 1px dashed var(--color-border);
+      font-size: 0.88rem;
+      color: var(--color-text-muted);
+    }
+
+    .en-block p+p {
+      margin-top: 0.5rem;
+    }
+
+    body.show-en .en-block {
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      font-size: 0.8rem;
+      color: var(--color-text-muted);
+    }
+
+    footer .app-info {
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 2rem 1rem 1.75rem;
+      }
+
+      header h1 {
+        font-size: 1.35rem;
+      }
+
+      main {
+        padding: 1.5rem 1rem 3rem;
+      }
+
+      section {
+        padding: 1.25rem 1.25rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="app-icon">&#x1F4D6;</div>
+    <h1>備えメモ - 家族の防災手帳</h1>
+    <div class="subtitle">プライバシーポリシー / Privacy Policy</div>
+  </header>
+
+  <main>
+    <div class="lang-toggle">
+      <button
+        onclick="document.body.classList.toggle('show-en'); this.textContent = document.body.classList.contains('show-en') ? 'Hide English' : 'Show English'">Show
+        English</button>
+    </div>
+
+    <!-- 基本方針 -->
+    <section>
+      <h2>
+        基本方針
+        <span class="en">Our Commitment</span>
+      </h2>
+      <div class="highlight-box">
+        <p>本アプリは、お客様の個人情報を一切収集・送信しません。すべてのデータはお使いの端末内にのみ保存されます。</p>
+      </div>
+      <p>「備えメモ - 家族の防災手帳」（以下「本アプリ」）は、個人開発者が提供する iOS アプリです。本プライバシーポリシーは、本アプリにおけるデータの取り扱いについて説明します。</p>
+      <div class="en-block">
+        <p><strong>This app does not collect or transmit any personal information.</strong> All data is stored
+          exclusively on your device.</p>
+        <p>"Sonae Memo" (hereinafter "the App") is an iOS application provided by an independent developer based in
+          Japan. This Privacy Policy explains how data is handled within the App.</p>
+      </div>
+    </section>
+
+    <!-- データの保存 -->
+    <section>
+      <h2>
+        データの保存について
+        <span class="en">Data Storage</span>
+      </h2>
+      <p>本アプリで入力・保存されるすべてのデータ（メモ、家族情報、備蓄品リストなど）は、お使いの端末のローカルストレージにのみ保存されます。</p>
+      <ul>
+        <li>外部サーバーへのデータ送信は行いません</li>
+        <li>クラウド同期機能はありません</li>
+        <li>アプリを削除すると、すべてのデータが端末から消去されます</li>
+      </ul>
+      <div class="en-block">
+        <p>All data entered and saved in the App (notes, family information, supply lists, etc.) is stored solely in the
+          local storage of your device.</p>
+        <p>No data is transmitted to external servers. There is no cloud sync feature. Deleting the App will permanently
+          remove all data from your device.</p>
+      </div>
+    </section>
+
+    <!-- 個人情報の収集 -->
+    <section>
+      <h2>
+        個人情報の収集について
+        <span class="en">Collection of Personal Information</span>
+      </h2>
+      <p>本アプリは、個人情報を一切収集しません。</p>
+      <ul>
+        <li>アカウント登録は不要です</li>
+        <li>氏名、メールアドレス等の入力を求めることはありません</li>
+        <li>アクセス解析やトラッキングツールは使用していません</li>
+        <li>広告は表示されません</li>
+      </ul>
+      <div class="en-block">
+        <p>The App does not collect any personal information. No account registration is required. We do not ask for
+          your name, email address, or any other personal details. No analytics or tracking tools are used. No
+          advertisements are displayed.</p>
+      </div>
+    </section>
+
+    <!-- 位置情報 -->
+    <section>
+      <h2>
+        位置情報について
+        <span class="en">Location Information</span>
+      </h2>
+      <p>本アプリは、防災関連の機能を提供するために位置情報を利用する場合があります。</p>
+      <ul>
+        <li>位置情報の使用には、ユーザーの明示的な許可が必要です</li>
+        <li>取得した位置情報は端末内でのみ使用され、外部に送信されることはありません</li>
+        <li>位置情報の利用許可はいつでも端末の設定から変更できます</li>
+      </ul>
+      <div class="en-block">
+        <p>The App may use location information to provide disaster preparedness features. Location access requires your
+          explicit permission. Location data is used only on your device and is never transmitted externally. You can
+          change location permissions at any time in your device settings.</p>
+      </div>
+    </section>
+
+    <!-- 課金 -->
+    <section>
+      <h2>
+        アプリ内課金について
+        <span class="en">In-App Purchases</span>
+      </h2>
+      <p>本アプリでは、任意のチップ（Tip Jar）機能を提供しています。</p>
+      <ul>
+        <li>チップは Apple の StoreKit を通じて処理されます</li>
+        <li>決済情報は Apple が管理し、開発者がお客様の決済情報にアクセスすることはありません</li>
+        <li>チップの購入は完全に任意であり、アプリの機能に影響しません</li>
+      </ul>
+      <div class="en-block">
+        <p>The App offers an optional Tip Jar feature. Tips are processed through Apple's StoreKit. Payment information
+          is managed by Apple, and the developer has no access to your payment details. Tipping is entirely voluntary
+          and does not affect any App functionality.</p>
+      </div>
+    </section>
+
+    <!-- 第三者サービス -->
+    <section>
+      <h2>
+        第三者サービスについて
+        <span class="en">Third-Party Services</span>
+      </h2>
+      <p>本アプリは、以下の第三者サービスを利用しています。</p>
+      <ul>
+        <li><strong>Apple StoreKit</strong> -- アプリ内課金（チップ機能）の処理に使用。Appleのプライバシーポリシーが適用されます。</li>
+      </ul>
+      <p>上記以外の第三者サービス（広告、アクセス解析など）は一切使用していません。</p>
+      <div class="en-block">
+        <p>The App uses the following third-party service:</p>
+        <p><strong>Apple StoreKit</strong> -- Used for processing in-app purchases (Tip Jar). Apple's Privacy Policy
+          applies.</p>
+        <p>No other third-party services (advertising, analytics, etc.) are used.</p>
+      </div>
+    </section>
+
+    <!-- 子どものプライバシー -->
+    <section>
+      <h2>
+        お子様のプライバシーについて
+        <span class="en">Children's Privacy</span>
+      </h2>
+      <p>本アプリは個人情報を一切収集しないため、お子様を含むすべての年齢のユーザーに安心してご利用いただけます。</p>
+      <div class="en-block">
+        <p>Since the App does not collect any personal information, it can be safely used by users of all ages,
+          including children.</p>
+      </div>
+    </section>
+
+    <!-- ポリシーの変更 -->
+    <section>
+      <h2>
+        プライバシーポリシーの変更
+        <span class="en">Changes to This Policy</span>
+      </h2>
+      <p>本プライバシーポリシーは、必要に応じて更新される場合があります。重要な変更がある場合は、本ページにて通知いたします。</p>
+      <p>最終更新日: 2026年3月16日</p>
+      <div class="en-block">
+        <p>This Privacy Policy may be updated as needed. Any significant changes will be communicated on this page.</p>
+        <p>Last updated: March 16, 2026</p>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section>
+      <h2>
+        お問い合わせ
+        <span class="en">Contact</span>
+      </h2>
+      <p>本プライバシーポリシーに関するご質問がございましたら、以下までご連絡ください。</p>
+      <p>メール: <a href="mailto:foripodtouch@gmail.com" style="color: var(--color-accent);">foripodtouch@gmail.com</a></p>
+      <div class="en-block">
+        <p>If you have any questions about this Privacy Policy, please contact us at the email address above.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="app-info">備えメモ - 家族の防災手帳 (com.sonaememo.app)</div>
+    <div>iOS 17+ | &copy; 2026 備えメモ</div>
+  </footer>
+
+</body>
+
+</html>
